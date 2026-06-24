@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Skill Up is a modern education platform for career growth, flexible learning, and expert-led courses." />
+  <title>Skill Up | Learn, Grow, Succeed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <p>Loading Skill Up...</p>
+  </div>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Skill Up homepage">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="72" height="72" rx="20" fill="#2563EB" />
+            <path d="M18 44L30 32L42 42L54 24" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M54 24L54 34L44 34" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <div>
+          <p class="brand-name">Skill Up</p>
+          <span class="brand-tag">Career Growth Studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#programs">Programs</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button class="icon-button menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <span class="eyebrow">Learn with confidence</span>
+          <h1>Upgrade Your Skills, Accelerate Your Success</h1>
+          <p>Discover practical courses, industry-aligned certifications, and career coaching to help you move faster toward your next promotion.</p>
+          <div class="hero-actions">
+            <a href="#programs" class="button primary">Get Started</a>
+            <a href="#courses" class="button secondary">Explore Courses</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>95%</strong>
+              <span>Success Rate</span>
+            </div>
+            <div>
+              <strong>10K+</strong>
+              <span>Students</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="illustration-card">
+            <div class="illustration-glow"></div>
+            <div class="illustration-shape"></div>
+            <div class="illustration-content">
+              <div class="chart-card">
+                <p>Growth Plan</p>
+                <div class="chart-line"></div>
+              </div>
+              <div class="chart-progress">
+                <span>70%</span>
+                <div class="progress-bar"><div></div></div>
+              </div>
+              <div class="illustration-graphic" aria-hidden="true">
+                <svg viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="100" cy="80" r="52" fill="#60A5FA" opacity="0.35" />
+                  <circle cx="240" cy="140" r="70" fill="#2563EB" opacity="0.2" />
+                  <path d="M44 224L128 142L188 196L264 100" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M264 100L264 140L224 140" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="programs">
+      <div class="container section-header" data-reveal>
+        <span class="eyebrow">Why Skill Up?</span>
+        <h2>Everything you need to grow professionally</h2>
+      </div>
+      <div class="container features-grid">
+        <article class="feature-card" data-reveal>
+          <div class="feature-icon">🎓</div>
+          <h3>Expert Instructors</h3>
+          <p>Learn from vetted professionals who bring real-world experience to every lesson.</p>
+        </article>
+        <article class="feature-card" data-reveal>
+          <div class="feature-icon">⏱️</div>
+          <h3>Flexible Learning</h3>
+          <p>Study on your schedule with self-paced courses and live support when you need it.</p>
+        </article>
+        <article class="feature-card" data-reveal>
+          <div class="feature-icon">📜</div>
+          <h3>Industry Certifications</h3>
+          <p>Earn credentials that help your resume stand out and validate your new skills.</p>
+        </article>
+        <article class="feature-card" data-reveal>
+          <div class="feature-icon">💼</div>
+          <h3>Career Support</h3>
+          <p>Get personalized coaching, interview preparation, and networking guidance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="courses" id="courses">
+      <div class="container section-header" data-reveal>
+        <span class="eyebrow">Popular Courses</span>
+        <h2>Learn the skills employers are hiring for</h2>
+      </div>
+      <div class="container courses-grid">
+        <article class="course-card" data-reveal>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Lead with confidence course" />
+          <div class="course-body">
+            <h3>Leadership & Management</h3>
+            <p>Build influence, lead teams, and drive business outcomes with practical leadership tools.</p>
+            <div class="course-footer">
+              <span>⭐ 4.9</span>
+              <a href="#contact" class="button tertiary">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card" data-reveal>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="Data analytics course" />
+          <div class="course-body">
+            <h3>Data Analytics</h3>
+            <p>Master analytics, dashboards, and data storytelling to make smarter business decisions.</p>
+            <div class="course-footer">
+              <span>⭐ 4.8</span>
+              <a href="#contact" class="button tertiary">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card" data-reveal>
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=800&q=80" alt="UX design course" />
+          <div class="course-body">
+            <h3>UX & Product Design</h3>
+            <p>Create intuitive digital experiences, prototypes, and design systems with user-first thinking.</p>
+            <div class="course-footer">
+              <span>⭐ 4.7</span>
+              <a href="#contact" class="button tertiary">Enroll</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="stats" data-reveal>
+      <div class="container stats-grid">
+        <div class="stat-block">
+          <span class="stat-value" data-target="10000">0</span>
+          <p>Students</p>
+        </div>
+        <div class="stat-block">
+          <span class="stat-value" data-target="500">0</span>
+          <p>Courses</p>
+        </div>
+        <div class="stat-block">
+          <span class="stat-value" data-target="95">0</span>
+          <p>Success Rate</p>
+        </div>
+        <div class="stat-block">
+          <span class="stat-value" data-target="50">0</span>
+          <p>Expert Trainers</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="container section-header" data-reveal>
+        <span class="eyebrow">Client Stories</span>
+        <h2>They upgraded their skills and accelerated their careers</h2>
+      </div>
+      <div class="container testimonial-slider" data-reveal>
+        <button class="slider-nav prev" id="prevTestimonial" aria-label="Previous testimonial">←</button>
+        <div class="testimonial-track" id="testimonialTrack">
+          <article class="testimonial-card">
+            <p>"Skill Up helped me transition into product management with confidence. The learning path was practical and the coaching was outstanding."</p>
+            <footer>
+              <strong>Priya Sharma</strong>
+              <span>Product Manager</span>
+            </footer>
+          </article>
+          <article class="testimonial-card">
+            <p>"The data analytics course was engaging, hands-on, and immediately applicable at work. I saw my impact grow in just a few weeks."</p>
+            <footer>
+              <strong>Rohan Patel</strong>
+              <span>Business Analyst</span>
+            </footer>
+          </article>
+          <article class="testimonial-card">
+            <p>"The career support sessions helped me refine my resume and ace my interview. I landed my dream role thanks to Skill Up."</p>
+            <footer>
+              <strong>Anjali Verma</strong>
+              <span>UX Designer</span>
+            </footer>
+          </article>
+        </div>
+        <button class="slider-nav next" id="nextTestimonial" aria-label="Next testimonial">→</button>
+      </div>
+    </section>
+
+    <section class="cta-banner" data-reveal>
+      <div class="container cta-grid">
+        <div>
+          <span class="eyebrow light">Ready to level up?</span>
+          <h2>Join thousands of learners already accelerating their careers.</h2>
+        </div>
+        <a href="#contact" class="button primary">Start Learning Today</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="brand-logo footer-logo" aria-label="Skill Up homepage">
+          <span class="logo-mark small" aria-hidden="true">
+            <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="72" height="72" rx="20" fill="#fff" />
+              <path d="M18 44L30 32L42 42L54 24" stroke="#0B2D5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M54 24L54 34L44 34" stroke="#0B2D5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <div>
+            <p class="brand-name">Skill Up</p>
+            <span class="brand-tag">Career Growth Studio</span>
+          </div>
+        </a>
+        <p>Skill Up empowers professionals with career-building courses and mentorship for long-term success.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>Email: hello@skillup.com</p>
+        <p>Phone: +1 (800) 555-0199</p>
+        <div class="social-icons">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Skill Up. Crafted for modern learners.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
